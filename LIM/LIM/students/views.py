@@ -7,3 +7,4 @@ def home(request):
 
 def contact(request):
     return render(request, 'students/contact.html')
+    
