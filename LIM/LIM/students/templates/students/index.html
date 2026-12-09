@@ -1,0 +1,186 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LIM | Learning Inventory Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'students/css/style.css' %}">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="{% url 'home' %}">
+                <span class="brand-mark">L</span> Learning Inventory Management
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation" aria-controls="mainNavigation"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{% url 'contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="home">
+        <section class="hero-section py-5">
+            <div class="container py-4">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7">
+                        <p class="eyebrow mb-2">Learning resources, organized</p>
+                        <h1 class="display-4 fw-bold mb-3">Learning Inventory Management</h1>
+                        <p class="lead mb-4">
+                            Manage learning materials, track resources, and keep every course organized in one simple place.
+                        </p>
+                        <a class="btn btn-primary btn-lg" href="#features">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="features">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 feature-card">
+                            <div class="card-body p-4">
+                                <div class="feature-number" aria-hidden="true">01</div>
+                                <h2 class="h4 card-title">Organize</h2>
+                                <p class="card-text text-secondary">
+                                    Keep books, modules, and digital resources grouped for fast access.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 feature-card">
+                            <div class="card-body p-4">
+                                <div class="feature-number" aria-hidden="true">02</div>
+                                <h2 class="h4 card-title">Track</h2>
+                                <p class="card-text text-secondary">
+                                    Monitor availability and usage without losing sight of your inventory.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-12 col-lg-4">
+                        <article class="card h-100 feature-card">
+                            <div class="card-body p-4">
+                                <div class="feature-number" aria-hidden="true">03</div>
+                                <h2 class="h4 card-title">Share</h2>
+                                <p class="card-text text-secondary">
+                                    Give learners and educators a clear, consistent view of every resource.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light" id="inventory">
+            <div class="container">
+                <h2 class="h3 mb-4">Featured learning resources</h2>
+                <div class="table-responsive">
+                    <table class="table table-striped align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th scope="col">ID</th>
+                                <th scope="col">Resource</th>
+                                <th scope="col">Category</th>
+                                <th scope="col">Availability</th>
+                                <th scope="col">Location</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">LR-001</th><td>Introduction to Biology</td><td>Textbook</td><td>Available</td><td>Library A</td></tr>
+                            <tr><th scope="row">LR-002</th><td>World History Atlas</td><td>Reference</td><td>Checked out</td><td>Library B</td></tr>
+                            <tr><th scope="row">LR-003</th><td>Algebra Workbook</td><td>Workbook</td><td>Available</td><td>Room 204</td></tr>
+                            <tr><th scope="row">LR-004</th><td>Digital Design Basics</td><td>E-book</td><td>Available</td><td>Online</td></tr>
+                            <tr><th scope="row">LR-005</th><td>Earth Science Kit</td><td>Lab kit</td><td>In use</td><td>Science Lab</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="gallery">
+            <div class="container">
+                <h2 class="h3 mb-4">Learning in focus</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 gallery-grid">
+                    <div class="col">
+                        <figure class="gallery-card">
+                            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                                 alt="Rows of books in a library" loading="lazy">
+                            <figcaption>Explore the library</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="gallery-card">
+                            <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                                 alt="Students learning together in a classroom" loading="lazy">
+                            <figcaption>Learn together</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="gallery-card">
+                            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                                 alt="Open book on a study desk" loading="lazy">
+                            <figcaption>Find your next read</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="gallery-card">
+                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                                 alt="Bright classroom prepared for a lesson" loading="lazy">
+                            <figcaption>Make room to grow</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="gallery-card">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                                 alt="Learner working at a laptop" loading="lazy">
+                            <figcaption>Explore digital learning</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="gallery-card">
+                            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                                 alt="Notebook and learning materials on a desk" loading="lazy">
+                            <figcaption>Keep every resource close</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light" id="about">
+            <div class="container">
+                <h2 class="h3 mb-3">About Us</h2>
+                <p class="mb-0 text-secondary">
+                    Learning Inventory Management is a practical learning inventory management product designed to make resource management easier.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer bg-dark text-white py-4">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+            <p class="mb-0">&copy; <span id="year"></span> LIM. All rights reserved.</p>
+            <a class="text-white text-decoration-none" href="{% url 'contact' %}">Contact LIM</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

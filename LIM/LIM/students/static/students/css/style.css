@@ -1,0 +1,138 @@
+:root {
+    --lim-blue: #137c72;
+    --lim-navy: #111827;
+    --bs-primary: #137c72;
+    --bs-primary-rgb: 19, 124, 114;
+    --bs-link-color: #137c72;
+    --bs-link-hover-color: #0d5f57;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--lim-navy);
+    font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+}
+
+.navbar {
+    min-height: 64px;
+    background-color: #173b4f;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+    color: #b7eee5;
+}
+
+.brand-mark {
+    display: inline-grid;
+    width: 32px;
+    height: 32px;
+    place-items: center;
+    margin-right: 6px;
+    border-radius: 8px;
+    background: var(--lim-blue);
+}
+
+.hero-section {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(135deg, rgba(37, 99, 235, 0.08), transparent 60%),
+        #f8fafc;
+}
+
+.eyebrow {
+    color: var(--lim-blue);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.feature-card {
+    border: 0;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+}
+
+.feature-card,
+.gallery-card,
+.contact-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+}
+
+.feature-number {
+    color: var(--lim-blue);
+    font-size: 0.875rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+}
+
+.gallery-card {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
+}
+
+.gallery-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.16);
+}
+
+.gallery-card img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.gallery-card figcaption {
+    padding: 0.9rem 1rem;
+    font-weight: 600;
+}
+
+.contact-section {
+    min-height: calc(100vh - 144px);
+    background: #f8fafc;
+}
+
+.contact-card {
+    border: 0;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.contact-card:hover {
+    transform: translateY(-3px);
+}
+
+.form-control:focus {
+    border-color: var(--lim-blue);
+    box-shadow: 0 0 0 0.25rem rgba(19, 124, 114, 0.2);
+}
+
+@media (max-width: 575.98px) {
+    .hero-section {
+        min-height: 360px;
+        text-align: center;
+    }
+
+    .display-4 {
+        font-size: 3rem;
+    }
+}
